@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fd9c20b33a412169aea783546f25702d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_fd9c20b33a412169aea783546f25702d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fd9c20b33a412169aea783546f25702d = L.map(
+                "map_fd9c20b33a412169aea783546f25702d",
+                {
+                    center: [39.1066033125, -121.7075440625],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4c534b69879eece69f5407fb0189208e = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4c534b69879eece69f5407fb0189208e.addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+            var circle_marker_9a39f627e457a5d458c882ff951df66a = L.circleMarker(
+                [40.55013, -122.38092],
+                {"bubblingMouseEvents": true, "color": "#ff0033", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0033", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_edfe1f357cd189e95840749564bf7949 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7a6b1ecd6b6ad646a719e6a5a8818a7b = $(`<div id="html_7a6b1ecd6b6ad646a719e6a5a8818a7b" style="width: 100.0%; height: 100.0%;"><b>Redding - Health Department</b><br>Mean PM2.5: 33.6 µg/m³<br>Max PM2.5: 105.8 µg/m³<br>Observation days: 10</div>`)[0];
+                popup_edfe1f357cd189e95840749564bf7949.setContent(html_7a6b1ecd6b6ad646a719e6a5a8818a7b);
+            
+        
+
+        circle_marker_9a39f627e457a5d458c882ff951df66a.bindPopup(popup_edfe1f357cd189e95840749564bf7949)
+        ;
+
+        
+    
+    
+            var circle_marker_387eec3bf88141bd8f3978973f66eb1b = L.circleMarker(
+                [39.939567, -120.944376],
+                {"bubblingMouseEvents": true, "color": "#ff0033", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0033", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_44bc4e36082e344878a4107471cab053 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ae580fa91b5edfa4b523994851a58408 = $(`<div id="html_ae580fa91b5edfa4b523994851a58408" style="width: 100.0%; height: 100.0%;"><b>Quincy-N Church Street</b><br>Mean PM2.5: 25.5 µg/m³<br>Max PM2.5: 156.8 µg/m³<br>Observation days: 71</div>`)[0];
+                popup_44bc4e36082e344878a4107471cab053.setContent(html_ae580fa91b5edfa4b523994851a58408);
+            
+        
+
+        circle_marker_387eec3bf88141bd8f3978973f66eb1b.bindPopup(popup_44bc4e36082e344878a4107471cab053)
+        ;
+
+        
+    
+    
+            var circle_marker_c1c2a3f8f701cf946550d1c5e18c5a3a = L.circleMarker(
+                [40.17093, -122.25556],
+                {"bubblingMouseEvents": true, "color": "#ed1133", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ed1133", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_e85680dc717d958c6f04bb38d55a97a9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0a3a1edc2d0c1b5e7f66671a6c7288f8 = $(`<div id="html_0a3a1edc2d0c1b5e7f66671a6c7288f8" style="width: 100.0%; height: 100.0%;"><b>Red Bluff-Walnut St. District Office</b><br>Mean PM2.5: 19.9 µg/m³<br>Max PM2.5: 116.0 µg/m³<br>Observation days: 246</div>`)[0];
+                popup_e85680dc717d958c6f04bb38d55a97a9.setContent(html_0a3a1edc2d0c1b5e7f66671a6c7288f8);
+            
+        
+
+        circle_marker_c1c2a3f8f701cf946550d1c5e18c5a3a.bindPopup(popup_e85680dc717d958c6f04bb38d55a97a9)
+        ;
+
+        
+    
+    
+            var circle_marker_96f87b4e3534e6701e0c051acbe51cfc = L.circleMarker(
+                [39.021221, -122.281803],
+                {"bubblingMouseEvents": true, "color": "#eb1333", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#eb1333", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_ffb519adf06588eaa64681409f390825 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_de0a96de70b473b4450044231695b443 = $(`<div id="html_de0a96de70b473b4450044231695b443" style="width: 100.0%; height: 100.0%;"><b>Cortina Indian Rancheria</b><br>Mean PM2.5: 19.8 µg/m³<br>Max PM2.5: 149.3 µg/m³<br>Observation days: 241</div>`)[0];
+                popup_ffb519adf06588eaa64681409f390825.setContent(html_de0a96de70b473b4450044231695b443);
+            
+        
+
+        circle_marker_96f87b4e3534e6701e0c051acbe51cfc.bindPopup(popup_ffb519adf06588eaa64681409f390825)
+        ;
+
+        
+    
+    
+            var circle_marker_9a391f308df690229f8e19fff2436a18 = L.circleMarker(
+                [39.81336, -120.47069],
+                {"bubblingMouseEvents": true, "color": "#d92533", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d92533", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_4f1f6c8f796af38d6d7b08fa53d636a4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ea3709a82cf263d899cf8f6e43e00fd0 = $(`<div id="html_ea3709a82cf263d899cf8f6e43e00fd0" style="width: 100.0%; height: 100.0%;"><b>Portola</b><br>Mean PM2.5: 18.9 µg/m³<br>Max PM2.5: 81.5 µg/m³<br>Observation days: 45</div>`)[0];
+                popup_4f1f6c8f796af38d6d7b08fa53d636a4.setContent(html_ea3709a82cf263d899cf8f6e43e00fd0);
+            
+        
+
+        circle_marker_9a391f308df690229f8e19fff2436a18.bindPopup(popup_4f1f6c8f796af38d6d7b08fa53d636a4)
+        ;
+
+        
+    
+    
+            var circle_marker_aeddbe3b9046ece7f658056be2ad02d9 = L.circleMarker(
+                [39.138773, -121.618549],
+                {"bubblingMouseEvents": true, "color": "#d52933", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d52933", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_d79c0aa8e5b944bfb5b48931b76f6874 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_20c575ffa5872b11fc2c6fa9dd162234 = $(`<div id="html_20c575ffa5872b11fc2c6fa9dd162234" style="width: 100.0%; height: 100.0%;"><b>Yuba City</b><br>Mean PM2.5: 18.7 µg/m³<br>Max PM2.5: 89.9 µg/m³<br>Observation days: 490</div>`)[0];
+                popup_d79c0aa8e5b944bfb5b48931b76f6874.setContent(html_20c575ffa5872b11fc2c6fa9dd162234);
+            
+        
+
+        circle_marker_aeddbe3b9046ece7f658056be2ad02d9.bindPopup(popup_d79c0aa8e5b944bfb5b48931b76f6874)
+        ;
+
+        
+    
+    
+            var circle_marker_58f5276897a8cbf6fdb66f347c09b3a0 = L.circleMarker(
+                [39.76168, -121.84047],
+                {"bubblingMouseEvents": true, "color": "#a85633", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a85633", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_a77477d0e78a5eee2e073783f6e336d9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_da9f0cc46613dc90b210ae3560690c5b = $(`<div id="html_da9f0cc46613dc90b210ae3560690c5b" style="width: 100.0%; height: 100.0%;"><b>Chico-East Avenue</b><br>Mean PM2.5: 16.4 µg/m³<br>Max PM2.5: 102.8 µg/m³<br>Observation days: 239</div>`)[0];
+                popup_a77477d0e78a5eee2e073783f6e336d9.setContent(html_da9f0cc46613dc90b210ae3560690c5b);
+            
+        
+
+        circle_marker_58f5276897a8cbf6fdb66f347c09b3a0.bindPopup(popup_a77477d0e78a5eee2e073783f6e336d9)
+        ;
+
+        
+    
+    
+            var circle_marker_f0c35f42acde29591ddd1b0a7e2ee6ff = L.circleMarker(
+                [38.683304, -121.164457],
+                {"bubblingMouseEvents": true, "color": "#956933", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#956933", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_48541776439934af9431d6d6af0b2158 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_15324c8877630a6e3c7916ea074597af = $(`<div id="html_15324c8877630a6e3c7916ea074597af" style="width: 100.0%; height: 100.0%;"><b>Folsom-Natoma St.</b><br>Mean PM2.5: 15.5 µg/m³<br>Max PM2.5: 265.8 µg/m³<br>Observation days: 491</div>`)[0];
+                popup_48541776439934af9431d6d6af0b2158.setContent(html_15324c8877630a6e3c7916ea074597af);
+            
+        
+
+        circle_marker_f0c35f42acde29591ddd1b0a7e2ee6ff.bindPopup(popup_48541776439934af9431d6d6af0b2158)
+        ;
+
+        
+    
+    
+            var circle_marker_7076829ce610c7682965d7d96dce2827 = L.circleMarker(
+                [39.18919, -121.99887],
+                {"bubblingMouseEvents": true, "color": "#8d7133", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8d7133", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_f75ce0d1b9fb7f106329d785f7992a58 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_625db42a556425aeb97ddd7e285ba5be = $(`<div id="html_625db42a556425aeb97ddd7e285ba5be" style="width: 100.0%; height: 100.0%;"><b>Colusa-Sunrise Blvd</b><br>Mean PM2.5: 15.0 µg/m³<br>Max PM2.5: 86.7 µg/m³<br>Observation days: 239</div>`)[0];
+                popup_f75ce0d1b9fb7f106329d785f7992a58.setContent(html_625db42a556425aeb97ddd7e285ba5be);
+            
+        
+
+        circle_marker_7076829ce610c7682965d7d96dce2827.bindPopup(popup_f75ce0d1b9fb7f106329d785f7992a58)
+        ;
+
+        
+    
+    
+            var circle_marker_08451b09da5cb02d3c41ef42812f757f = L.circleMarker(
+                [38.593322, -121.503795],
+                {"bubblingMouseEvents": true, "color": "#6d9133", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6d9133", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_da9ef52ea01eaf9836bf6e016d0cadae = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8816b65219c67cbbca820c407b2f9d0e = $(`<div id="html_8816b65219c67cbbca820c407b2f9d0e" style="width: 100.0%; height: 100.0%;"><b>Sacramento-Bercut Drive</b><br>Mean PM2.5: 13.4 µg/m³<br>Max PM2.5: 87.0 µg/m³<br>Observation days: 227</div>`)[0];
+                popup_da9ef52ea01eaf9836bf6e016d0cadae.setContent(html_8816b65219c67cbbca820c407b2f9d0e);
+            
+        
+
+        circle_marker_08451b09da5cb02d3c41ef42812f757f.bindPopup(popup_da9ef52ea01eaf9836bf6e016d0cadae)
+        ;
+
+        
+    
+    
+            var circle_marker_3963284ded436c14a6719ebbb4b67545 = L.circleMarker(
+                [38.494475, -121.211131],
+                {"bubblingMouseEvents": true, "color": "#5aa433", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5aa433", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_405d2363a3f90fe678516727577c7c58 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_019c965b4c175b332b754afe97102b16 = $(`<div id="html_019c965b4c175b332b754afe97102b16" style="width: 100.0%; height: 100.0%;"><b>Sloughhouse</b><br>Mean PM2.5: 12.5 µg/m³<br>Max PM2.5: 190.5 µg/m³<br>Observation days: 221</div>`)[0];
+                popup_405d2363a3f90fe678516727577c7c58.setContent(html_019c965b4c175b332b754afe97102b16);
+            
+        
+
+        circle_marker_3963284ded436c14a6719ebbb4b67545.bindPopup(popup_405d2363a3f90fe678516727577c7c58)
+        ;
+
+        
+    
+    
+            var circle_marker_678649969e546956c02df4b84c752058 = L.circleMarker(
+                [38.66121, -121.73269],
+                {"bubblingMouseEvents": true, "color": "#3fbf33", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3fbf33", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_77aaaf16760b20737aeaa95f6ec48c7c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2a852be802f391f47e1f4d0616c21913 = $(`<div id="html_2a852be802f391f47e1f4d0616c21913" style="width: 100.0%; height: 100.0%;"><b>Woodland-Gibson Road</b><br>Mean PM2.5: 11.1 µg/m³<br>Max PM2.5: 33.8 µg/m³<br>Observation days: 21</div>`)[0];
+                popup_77aaaf16760b20737aeaa95f6ec48c7c.setContent(html_2a852be802f391f47e1f4d0616c21913);
+            
+        
+
+        circle_marker_678649969e546956c02df4b84c752058.bindPopup(popup_77aaaf16760b20737aeaa95f6ec48c7c)
+        ;
+
+        
+    
+    
+            var circle_marker_c362c042d0d1dedf1f170ce055001fbf = L.circleMarker(
+                [38.613779, -121.368014],
+                {"bubblingMouseEvents": true, "color": "#3fbf33", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3fbf33", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_a766d3c74e8e798a89b739409e9d4b85 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3713daca09f850ebbb52675f134e0228 = $(`<div id="html_3713daca09f850ebbb52675f134e0228" style="width: 100.0%; height: 100.0%;"><b>Sacramento-Del Paso Manor</b><br>Mean PM2.5: 11.1 µg/m³<br>Max PM2.5: 95.5 µg/m³<br>Observation days: 367</div>`)[0];
+                popup_a766d3c74e8e798a89b739409e9d4b85.setContent(html_3713daca09f850ebbb52675f134e0228);
+            
+        
+
+        circle_marker_c362c042d0d1dedf1f170ce055001fbf.bindPopup(popup_a766d3c74e8e798a89b739409e9d4b85)
+        ;
+
+        
+    
+    
+            var circle_marker_1585ae68fce4f784d4b8835a5df39bfe = L.circleMarker(
+                [38.56844, -121.49311],
+                {"bubblingMouseEvents": true, "color": "#3dc133", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3dc133", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_04e4192a49cdf4cf840a011ef7e9a70c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fbbf85dc102e74f88c8b2f8342233117 = $(`<div id="html_fbbf85dc102e74f88c8b2f8342233117" style="width: 100.0%; height: 100.0%;"><b>Sacramento-1309 T Street</b><br>Mean PM2.5: 11.0 µg/m³<br>Max PM2.5: 89.1 µg/m³<br>Observation days: 255</div>`)[0];
+                popup_04e4192a49cdf4cf840a011ef7e9a70c.setContent(html_fbbf85dc102e74f88c8b2f8342233117);
+            
+        
+
+        circle_marker_1585ae68fce4f784d4b8835a5df39bfe.bindPopup(popup_04e4192a49cdf4cf840a011ef7e9a70c)
+        ;
+
+        
+    
+    
+            var circle_marker_f5d425a8e443b72a8444b5072259b7a3 = L.circleMarker(
+                [38.102507, -122.237976],
+                {"bubblingMouseEvents": true, "color": "#07f733", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#07f733", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_c45c6eb2312d8190b469a186dced1689 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b6587ce9b2e10cd170cb179e9f300a81 = $(`<div id="html_b6587ce9b2e10cd170cb179e9f300a81" style="width: 100.0%; height: 100.0%;"><b>Vallejo</b><br>Mean PM2.5: 8.3 µg/m³<br>Max PM2.5: 32.0 µg/m³<br>Observation days: 477</div>`)[0];
+                popup_c45c6eb2312d8190b469a186dced1689.setContent(html_b6587ce9b2e10cd170cb179e9f300a81);
+            
+        
+
+        circle_marker_f5d425a8e443b72a8444b5072259b7a3.bindPopup(popup_c45c6eb2312d8190b469a186dced1689)
+        ;
+
+        
+    
+    
+            var circle_marker_a861af690dc6931daf1c26c4f10df4e3 = L.circleMarker(
+                [38.403765, -122.818294],
+                {"bubblingMouseEvents": true, "color": "#00ff33", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff33", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fd9c20b33a412169aea783546f25702d);
+        
+    
+        var popup_41fde18ebc937f8dba409d9a2ba9f342 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_be50d51d38cd0a3e241bbe5f321631e0 = $(`<div id="html_be50d51d38cd0a3e241bbe5f321631e0" style="width: 100.0%; height: 100.0%;"><b>Sebastopol</b><br>Mean PM2.5: 7.9 µg/m³<br>Max PM2.5: 29.5 µg/m³<br>Observation days: 194</div>`)[0];
+                popup_41fde18ebc937f8dba409d9a2ba9f342.setContent(html_be50d51d38cd0a3e241bbe5f321631e0);
+            
+        
+
+        circle_marker_a861af690dc6931daf1c26c4f10df4e3.bindPopup(popup_41fde18ebc937f8dba409d9a2ba9f342)
+        ;
+
+        
+    
+</script>
+</html>
